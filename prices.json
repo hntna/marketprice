@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-16T18:16:21+07:00",
+ "updated_at": "2026-12-17T03:23:25+07:00",
  "gold_btmh": {
   "source": "giavang.org (Bảo Tín Mạnh Hải)",
-  "source_time": "18:15:03 16/12/2026",
+  "source_time": "22:55:02 16/12/2026",
   "unit": "VND/lượng",
   "sjc": {
    "name": "Vàng miếng SJC (Cty CP BTMH)",
@@ -17,7 +17,7 @@
  },
  "usd_vnd": {
   "source": "Vietcombank (pXML)",
-  "source_time": "12/16/2026 6:02:27 PM",
+  "source_time": "12/17/2026 3:15:15 AM",
   "buy_cash": 25850.0,
   "buy_transfer": 25880.0,
   "sell": 26260.0
@@ -26,11 +26,11 @@
   "source": "Yahoo Finance",
   "unit": "USD/thùng",
   "brent": {
-   "price": 82.74,
+   "price": 84.99,
    "prev_close": 81.78
   },
   "wti": {
-   "price": 76.91,
+   "price": 78.78,
    "prev_close": 76.08
   }
  },
@@ -42,8 +42,8 @@
    "percent": -0.1
   },
   "spx": {
-   "price": 6893.46,
-   "prev_close": 6984.58
+   "price": 6987.98,
+   "prev_close": 6893.46
   }
  },
  "chart_btc": [
@@ -27564,6 +27564,19 @@
    "wti": 76.91,
    "vnindex": 1657.6,
    "spx": 6893.46,
+   "btc": 64081.98828125,
+   "xau": 4197.0,
+   "spread": 2621431.3069999814
+  },
+  {
+   "t": "2026-12-17T03:23:25+07:00",
+   "usd_sell": 26260.0,
+   "gold_ring_sell": 134700000,
+   "gold_sjc_sell": 135500000,
+   "brent": 84.99,
+   "wti": 78.78,
+   "vnindex": 1657.6,
+   "spx": 6987.98,
    "btc": 64081.98828125,
    "xau": 4197.0,
    "spread": 2621431.3069999814
