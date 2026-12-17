@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-17T14:47:16+07:00",
+ "updated_at": "2026-12-17T21:55:10+07:00",
  "gold_btmh": {
   "source": "giavang.org (Bảo Tín Mạnh Hải)",
-  "source_time": "14:45:03 17/12/2026",
+  "source_time": "21:55:02 17/12/2026",
   "unit": "VND/lượng",
   "sjc": {
    "name": "Vàng miếng SJC (Cty CP BTMH)",
@@ -11,27 +11,27 @@
   },
   "ring": {
    "name": "Vàng Kim Gia Bảo 24K (999.9)",
-   "buy": 130700000,
-   "sell": 134700000
+   "buy": 130400000,
+   "sell": 134400000
   }
  },
  "usd_vnd": {
   "source": "Vietcombank (pXML)",
-  "source_time": "12/17/2026 2:45:00 PM",
-  "buy_cash": 25850.0,
-  "buy_transfer": 25880.0,
-  "sell": 26260.0
+  "source_time": "12/17/2026 9:48:08 PM",
+  "buy_cash": 25880.0,
+  "buy_transfer": 25910.0,
+  "sell": 26290.0
  },
  "oil": {
   "source": "Yahoo Finance",
   "unit": "USD/thùng",
   "brent": {
-   "price": 86.2,
+   "price": 87.03,
    "prev_close": 84.6
   },
   "wti": {
-   "price": 79.9,
-   "prev_close": 78.34
+   "price": 80.58,
+   "prev_close": 77.94
   }
  },
  "indices": {
@@ -42,8 +42,8 @@
    "percent": -0.54
   },
   "spx": {
-   "price": 6974.08,
-   "prev_close": 6984.58
+   "price": 7110.57,
+   "prev_close": 6974.08
   }
  },
  "chart_btc": [
@@ -27606,6 +27606,19 @@
    "btc": 64081.98828125,
    "xau": 4197.0,
    "spread": 2621431.3069999814
+  },
+  {
+   "t": "2026-12-17T21:55:10+07:00",
+   "usd_sell": 26290.0,
+   "gold_ring_sell": 134400000,
+   "gold_sjc_sell": 135500000,
+   "brent": 87.03,
+   "wti": 80.58,
+   "vnindex": 1648.63,
+   "spx": 7110.57,
+   "btc": 64081.98828125,
+   "xau": 4197.0,
+   "spread": 2469627.915499985
   }
  ]
 }
