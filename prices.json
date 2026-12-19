@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T01:52:41+07:00",
+ "updated_at": "2026-12-20T04:55:19+07:00",
  "gold_btmh": {
   "source": "giavang.org (Bảo Tín Mạnh Hải)",
   "source_time": "22:55:02 19/12/2026",
@@ -17,7 +17,7 @@
  },
  "usd_vnd": {
   "source": "Vietcombank (pXML)",
-  "source_time": "12/20/2026 1:41:57 AM",
+  "source_time": "12/20/2026 4:45:09 AM",
   "buy_cash": 25840.0,
   "buy_transfer": 25870.0,
   "sell": 26250.0
@@ -27743,6 +27743,19 @@
   },
   {
    "t": "2026-12-20T01:52:41+07:00",
+   "usd_sell": 26250.0,
+   "gold_ring_sell": 134500000,
+   "gold_sjc_sell": 135500000,
+   "brent": 87.8,
+   "wti": 80.69,
+   "vnindex": 1643.33,
+   "spx": 7301.33,
+   "btc": 64081.98828125,
+   "xau": 4197.0,
+   "spread": 2672032.437499985
+  },
+  {
+   "t": "2026-12-20T04:55:19+07:00",
    "usd_sell": 26250.0,
    "gold_ring_sell": 134500000,
    "gold_sjc_sell": 135500000,
