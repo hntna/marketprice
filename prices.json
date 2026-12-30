@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T00:29:16+07:00",
+ "updated_at": "2026-12-31T05:54:31+07:00",
  "gold_btmh": {
   "source": "giavang.org (Bảo Tín Mạnh Hải)",
   "source_time": "22:55:02 30/12/2026",
@@ -17,7 +17,7 @@
  },
  "usd_vnd": {
   "source": "Vietcombank (pXML)",
-  "source_time": "12/31/2026 12:24:08 AM",
+  "source_time": "12/31/2026 5:41:27 AM",
   "buy_cash": 25730.0,
   "buy_transfer": 25760.0,
   "sell": 26140.0
@@ -26,11 +26,11 @@
   "source": "Yahoo Finance",
   "unit": "USD/thùng",
   "brent": {
-   "price": 84.94,
+   "price": 85.44,
    "prev_close": 87.18
   },
   "wti": {
-   "price": 76.89,
+   "price": 77.43,
    "prev_close": 78.93
   }
  },
@@ -38,7 +38,7 @@
   "source": "CafeF / Yahoo",
   "vnindex": null,
   "spx": {
-   "price": 7346.6,
+   "price": 7331.44,
    "prev_close": 7393.4
   }
  },
@@ -28323,6 +28323,18 @@
    "brent": 84.94,
    "wti": 76.89,
    "spx": 7346.6,
+   "btc": 64081.98828125,
+   "xau": 4197.0,
+   "spread": 928644.872999981
+  },
+  {
+   "t": "2026-12-31T05:54:31+07:00",
+   "usd_sell": 26140.0,
+   "gold_ring_sell": 133500000,
+   "gold_sjc_sell": 133200000,
+   "brent": 85.44,
+   "wti": 77.43,
+   "spx": 7331.44,
    "btc": 64081.98828125,
    "xau": 4197.0,
    "spread": 928644.872999981
